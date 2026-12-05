@@ -49,45 +49,73 @@
 
 <table>
 <tr>
-<td width="54%" valign="top">
-<em>
-Do not go gentle into that good night,<br>
+<td width="50%" valign="top">
+<em>Do not go gentle into that good night,<br>
 Old age should burn and rave at close of day;<br>
-Rage, rage against the dying of the light.<br><br>
-Though wise men at their end know dark is right,<br>
-Because their words had forked no lightning they<br>
-Do not go gentle into that good night.<br><br>
-Good men, the last wave by, crying how bright<br>
-Their frail deeds might have danced in a green bay,<br>
-Rage, rage against the dying of the light.<br><br>
-Wild men who caught and sang the sun in flight,<br>
-And learn, too late, they grieved it on its way,<br>
-Do not go gentle into that good night.<br><br>
-Grave men, near death, who see with blinding sight<br>
-Blind eyes could blaze like meteors and be gay,<br>
-Rage, rage against the dying of the light.<br><br>
-And you, my father, there on the sad height,<br>
-Curse, bless, me now with your fierce tears, I pray.<br>
-Do not go gentle into that good night.<br>
-Rage, rage against the dying of the light.
-</em>
+Rage, rage against the dying of the light.</em>
 </td>
-<td width="46%" valign="top">
+<td width="50%" valign="top">
 不要温和地走进那个良夜，<br>
 老年应当在日暮时燃烧咆哮；<br>
-怒斥，怒斥光明的消逝。<br><br>
+怒斥，怒斥光明的消逝。
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<em>Though wise men at their end know dark is right,<br>
+Because their words had forked no lightning they<br>
+Do not go gentle into that good night.</em>
+</td>
+<td width="50%" valign="top">
 虽然智慧的人临终时懂得黑暗有理，<br>
 因为他们的话没有迸发出闪电，他们<br>
-也并不温和地走进那个良夜。<br><br>
+也并不温和地走进那个良夜。
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<em>Good men, the last wave by, crying how bright<br>
+Their frail deeds might have danced in a green bay,<br>
+Rage, rage against the dying of the light.</em>
+</td>
+<td width="50%" valign="top">
 善良的人，当最后一浪过去，高呼他们脆弱的善行<br>
 可能曾会多么光辉地在绿色的海湾里舞蹈，<br>
-怒斥，怒斥光明的消逝。<br><br>
+怒斥，怒斥光明的消逝。
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<em>Wild men who caught and sang the sun in flight,<br>
+And learn, too late, they grieved it on its way,<br>
+Do not go gentle into that good night.</em>
+</td>
+<td width="50%" valign="top">
 狂暴的人抓住并歌唱过翱翔的太阳，<br>
 懂得，但为时太晚，他们使太阳在途中悲伤，<br>
-也并不温和地走进那个良夜。<br><br>
+也并不温和地走进那个良夜。
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<em>Grave men, near death, who see with blinding sight<br>
+Blind eyes could blaze like meteors and be gay,<br>
+Rage, rage against the dying of the light.</em>
+</td>
+<td width="50%" valign="top">
 严肃的人，接近死亡，用炫目的视觉看出<br>
 失明的眼睛可以像流星一样闪耀欢欣，<br>
-怒斥，怒斥光明的消逝。<br><br>
+怒斥，怒斥光明的消逝。
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<em>And you, my father, there on the sad height,<br>
+Curse, bless, me now with your fierce tears, I pray.<br>
+Do not go gentle into that good night.<br>
+Rage, rage against the dying of the light.</em>
+</td>
+<td width="50%" valign="top">
 您啊，我的父亲。在那悲哀的高处，<br>
 现在用您的热泪诅咒我，祝福我吧。我求您。<br>
 不要温和地走进那个良夜。<br>
