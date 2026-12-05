@@ -1,0 +1,13 @@
+﻿__pycache__/
+*.pyc
+.pytest_cache/
+.omx/
+.codex/
+.claude/
+.gemini/
+.env
+.env.*
+*.log
+.update_projects_*.tmp
+.DS_Store
+Thumbs.db
