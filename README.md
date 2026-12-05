@@ -1,9 +1,5 @@
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg">
-    <img alt="Do not go gentle into that good night — @jacktan562688" src="./assets/hero-dark.svg" width="100%">
-  </picture>
+  <img alt="Do not go gentle into that good night — @jacktan562688" src="./assets/hero-gargantua.png" width="100%">
 </p>
 
 <br>
