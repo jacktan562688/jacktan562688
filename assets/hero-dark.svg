@@ -3,29 +3,29 @@
     <style>
       .eyebrow {
         font-family: ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Menlo, Consolas, monospace;
-        font-size: 11px;
-        letter-spacing: 3.4px;
+        font-size: 16px;
+        letter-spacing: 3.2px;
         fill: #C9A46A;
       }
       .verse-en {
         font-family: Georgia, 'Times New Roman', 'Palatino Linotype', serif;
         font-style: italic;
         font-weight: 400;
-        font-size: 36px;
+        font-size: 50px;
         letter-spacing: 0.4px;
         fill: #F3EFE7;
       }
       .verse-zh {
         font-family: 'Noto Serif SC', 'Source Han Serif SC', 'Songti SC', 'STSong', 'SimSun', Georgia, serif;
-        font-size: 15.5px;
-        letter-spacing: 3.2px;
-        fill: #9CA3B2;
+        font-size: 24px;
+        letter-spacing: 3.6px;
+        fill: #B4BAC7;
       }
       .identity {
         font-family: ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Menlo, Consolas, monospace;
-        font-size: 11.5px;
-        letter-spacing: 2px;
-        fill: #7B8394;
+        font-size: 18px;
+        letter-spacing: 2.2px;
+        fill: #8D96A8;
       }
       .coord {
         font-family: ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Menlo, Consolas, monospace;
@@ -154,16 +154,16 @@
 
     <!-- Astronomical Precision Reticle Arcs -->
     <g fill="none" stroke="#C9A46A" stroke-width="0.6" opacity="0.14">
-      <circle cx="905" cy="192" r="148" stroke-dasharray="2 7"/>
-      <circle cx="905" cy="192" r="218" stroke-dasharray="1 10"/>
-      <line x1="650" y1="192" x2="672" y2="192"/>
-      <line x1="1138" y1="192" x2="1158" y2="192"/>
-      <line x1="905" y1="22" x2="905" y2="38"/>
-      <line x1="905" y1="346" x2="905" y2="362"/>
+      <circle cx="925" cy="190" r="148" stroke-dasharray="2 7"/>
+      <circle cx="925" cy="190" r="218" stroke-dasharray="1 10"/>
+      <line x1="670" y1="190" x2="692" y2="190"/>
+      <line x1="1158" y1="190" x2="1178" y2="190"/>
+      <line x1="925" y1="20" x2="925" y2="36"/>
+      <line x1="925" y1="344" x2="925" y2="360"/>
     </g>
 
     <!-- Gargantua Black Hole Assembly -->
-    <g transform="translate(905, 192) rotate(-8.5)">
+    <g transform="translate(925, 190) rotate(-8.5)">
       <!-- Ambient Corona Bloom -->
       <ellipse cx="0" cy="0" rx="260" ry="125" fill="url(#ambientBloom)" class="corona"/>
 
@@ -201,16 +201,16 @@
 
     <!-- Editorial Typography (Left Column) -->
     <g>
-      <text x="68" y="96" class="eyebrow">DYLAN THOMAS · INTERSTELLAR</text>
+      <text x="64" y="84" class="eyebrow">DYLAN THOMAS · INTERSTELLAR</text>
 
-      <text x="68" y="160" class="verse-en">Do not go gentle</text>
-      <text x="68" y="206" class="verse-en">into that good night.</text>
+      <text x="64" y="154" class="verse-en">Do not go gentle</text>
+      <text x="64" y="212" class="verse-en">into that good night.</text>
 
-      <text x="68" y="250" class="verse-zh">不要温和地走进那个良夜。</text>
+      <text x="64" y="266" class="verse-zh">不要温和地走进那个良夜。</text>
 
-      <line x1="68" y1="284" x2="128" y2="284" stroke="url(#goldRule)" stroke-width="1.2"/>
+      <line x1="64" y1="296" x2="148" y2="296" stroke="url(#goldRule)" stroke-width="1.6"/>
 
-      <text x="68" y="318" class="identity">@jacktan562688</text>
+      <text x="64" y="334" class="identity">@jacktan562688</text>
     </g>
   </g>
 
