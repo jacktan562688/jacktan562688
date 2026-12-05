@@ -1,0 +1,16 @@
+{
+  "username": "jacktan562688",
+  "max_projects": 6,
+  "exclude_repos": ["jacktan562688", "My-Pictures"],
+  "include_forks": false,
+  "include_archived": false,
+  "pinned_order": ["Engineering-Foundations"],
+  "overrides": {
+    "Engineering-Foundations": {
+      "summary": "工程实践作品集：五杆写字小贱钟、ESP32 按键调速 LED 与城市天气数据分析。",
+      "tags": ["Python", "ESP32", "Kinematics"],
+      "demo_url": "https://jacktan562688.github.io/Engineering-Foundations/",
+      "demo_label": "3D Portfolio"
+    }
+  }
+}

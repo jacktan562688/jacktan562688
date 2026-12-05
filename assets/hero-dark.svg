@@ -1,0 +1,219 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 380" width="1200" height="380" role="img" aria-label="Do not go gentle into that good night — @jacktan562688">
+  <defs>
+    <style>
+      .eyebrow {
+        font-family: ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Menlo, Consolas, monospace;
+        font-size: 11px;
+        letter-spacing: 3.4px;
+        fill: #C9A46A;
+      }
+      .verse-en {
+        font-family: Georgia, 'Times New Roman', 'Palatino Linotype', serif;
+        font-style: italic;
+        font-weight: 400;
+        font-size: 36px;
+        letter-spacing: 0.4px;
+        fill: #F3EFE7;
+      }
+      .verse-zh {
+        font-family: 'Noto Serif SC', 'Source Han Serif SC', 'Songti SC', 'STSong', 'SimSun', Georgia, serif;
+        font-size: 15.5px;
+        letter-spacing: 3.2px;
+        fill: #9CA3B2;
+      }
+      .identity {
+        font-family: ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Menlo, Consolas, monospace;
+        font-size: 11.5px;
+        letter-spacing: 2px;
+        fill: #7B8394;
+      }
+      .coord {
+        font-family: ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Menlo, Consolas, monospace;
+        font-size: 10px;
+        letter-spacing: 1.8px;
+        fill: #5B6272;
+      }
+      @keyframes coronaBreathe {
+        0%, 100% { opacity: 0.78; }
+        50% { opacity: 1; }
+      }
+      @keyframes starPulseA {
+        0%, 100% { opacity: 0.25; }
+        50% { opacity: 0.85; }
+      }
+      @keyframes starPulseB {
+        0%, 100% { opacity: 0.7; }
+        50% { opacity: 0.2; }
+      }
+      .corona { animation: coronaBreathe 9s ease-in-out infinite; }
+      .star-a { animation: starPulseA 6.5s ease-in-out infinite; }
+      .star-b { animation: starPulseB 8.2s ease-in-out infinite; }
+    </style>
+
+    <clipPath id="cardClip">
+      <rect x="0.5" y="0.5" width="1199" height="379" rx="14" ry="14"/>
+    </clipPath>
+
+    <radialGradient id="bgSpace" cx="76%" cy="51%" r="68%">
+      <stop offset="0%" stop-color="#17120D"/>
+      <stop offset="32%" stop-color="#0B0C11"/>
+      <stop offset="100%" stop-color="#06070A"/>
+    </radialGradient>
+
+    <radialGradient id="ambientBloom" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#F6D08E" stop-opacity="0.40"/>
+      <stop offset="34%" stop-color="#C98234" stop-opacity="0.18"/>
+      <stop offset="68%" stop-color="#6B3C15" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#06070A" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="photonHalo" cx="50%" cy="50%" r="50%">
+      <stop offset="62%" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="76%" stop-color="#F9E3B6" stop-opacity="0.72"/>
+      <stop offset="84%" stop-color="#D9943F" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#8A4D18" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="lensArcTop" x1="0%" y1="50%" x2="100%" y2="50%">
+      <stop offset="0%" stop-color="#8C531D" stop-opacity="0"/>
+      <stop offset="22%" stop-color="#D89847" stop-opacity="0.65"/>
+      <stop offset="50%" stop-color="#FFF2D6" stop-opacity="0.95"/>
+      <stop offset="78%" stop-color="#D49040" stop-opacity="0.62"/>
+      <stop offset="100%" stop-color="#7B4516" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="lensArcBottom" x1="0%" y1="50%" x2="100%" y2="50%">
+      <stop offset="0%" stop-color="#6B3B13" stop-opacity="0"/>
+      <stop offset="26%" stop-color="#BA7A32" stop-opacity="0.42"/>
+      <stop offset="50%" stop-color="#F1C984" stop-opacity="0.72"/>
+      <stop offset="74%" stop-color="#B0722C" stop-opacity="0.38"/>
+      <stop offset="100%" stop-color="#5E3310" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="diskFrontGlow" x1="0%" y1="50%" x2="100%" y2="50%">
+      <stop offset="0%" stop-color="#6A3810" stop-opacity="0"/>
+      <stop offset="14%" stop-color="#C27B2E" stop-opacity="0.45"/>
+      <stop offset="36%" stop-color="#F2C882" stop-opacity="0.88"/>
+      <stop offset="50%" stop-color="#FFF8E8" stop-opacity="1"/>
+      <stop offset="68%" stop-color="#E5A753" stop-opacity="0.82"/>
+      <stop offset="88%" stop-color="#9A581E" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#4A250A" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="diskBackGlow" x1="0%" y1="50%" x2="100%" y2="50%">
+      <stop offset="0%" stop-color="#5C3210" stop-opacity="0"/>
+      <stop offset="25%" stop-color="#AD6C29" stop-opacity="0.32"/>
+      <stop offset="50%" stop-color="#DFAA5B" stop-opacity="0.46"/>
+      <stop offset="75%" stop-color="#A66726" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#4A250A" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="goldRule" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#D7AF6E" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#D7AF6E" stop-opacity="0.1"/>
+    </linearGradient>
+
+    <filter id="softGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="5.5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <filter id="wideBlur" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="14"/>
+    </filter>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <!-- Deep Space Canvas -->
+    <rect width="1200" height="380" fill="url(#bgSpace)"/>
+
+    <!-- Subtle Starfield -->
+    <g fill="#E9ECF5">
+      <circle cx="96" cy="52" r="0.8" opacity="0.35"/>
+      <circle cx="182" cy="40" r="1.1" class="star-a"/>
+      <circle cx="294" cy="68" r="0.7" opacity="0.28"/>
+      <circle cx="430" cy="46" r="0.9" opacity="0.32"/>
+      <circle cx="526" cy="84" r="1.2" class="star-b"/>
+      <circle cx="604" cy="42" r="0.8" opacity="0.26"/>
+      <circle cx="662" cy="118" r="0.7" opacity="0.3"/>
+      <circle cx="712" cy="56" r="1.0" opacity="0.42"/>
+      <circle cx="810" cy="34" r="0.8" opacity="0.28"/>
+      <circle cx="1048" cy="48" r="1.1" class="star-a"/>
+      <circle cx="1128" cy="86" r="0.8" opacity="0.35"/>
+      <circle cx="1152" cy="148" r="0.7" opacity="0.25"/>
+      <circle cx="1104" cy="296" r="1.0" class="star-b"/>
+      <circle cx="1020" cy="336" r="0.7" opacity="0.3"/>
+      <circle cx="764" cy="334" r="0.9" opacity="0.32"/>
+      <circle cx="634" cy="316" r="0.8" opacity="0.24"/>
+      <circle cx="518" cy="342" r="1.0" opacity="0.28"/>
+      <circle cx="382" cy="330" r="0.7" opacity="0.22"/>
+    </g>
+
+    <!-- Astronomical Precision Reticle Arcs -->
+    <g fill="none" stroke="#C9A46A" stroke-width="0.6" opacity="0.14">
+      <circle cx="905" cy="192" r="148" stroke-dasharray="2 7"/>
+      <circle cx="905" cy="192" r="218" stroke-dasharray="1 10"/>
+      <line x1="650" y1="192" x2="672" y2="192"/>
+      <line x1="1138" y1="192" x2="1158" y2="192"/>
+      <line x1="905" y1="22" x2="905" y2="38"/>
+      <line x1="905" y1="346" x2="905" y2="362"/>
+    </g>
+
+    <!-- Gargantua Black Hole Assembly -->
+    <g transform="translate(905, 192) rotate(-8.5)">
+      <!-- Ambient Corona Bloom -->
+      <ellipse cx="0" cy="0" rx="260" ry="125" fill="url(#ambientBloom)" class="corona"/>
+
+      <!-- Outer Soft Lensing Mist -->
+      <ellipse cx="0" cy="-14" rx="108" ry="86" fill="none" stroke="#D99642" stroke-width="11" opacity="0.16" filter="url(#wideBlur)"/>
+      <ellipse cx="0" cy="16" rx="100" ry="74" fill="none" stroke="#B67128" stroke-width="9" opacity="0.12" filter="url(#wideBlur)"/>
+
+      <!-- Back Accretion Disk (Upper Half behind Event Horizon) -->
+      <path d="M -235 0 A 235 30 0 0 1 235 0" fill="none" stroke="url(#diskBackGlow)" stroke-width="14" filter="url(#softGlow)"/>
+      <path d="M -210 -2 A 210 24 0 0 1 210 -2" fill="none" stroke="url(#diskBackGlow)" stroke-width="3.5" opacity="0.7"/>
+
+      <!-- Gravitationally Lensed Upper & Lower Photon Arches -->
+      <path d="M -102 4 C -100 -94, 100 -94, 102 4" fill="none" stroke="url(#lensArcTop)" stroke-width="9" opacity="0.34" filter="url(#softGlow)"/>
+      <path d="M -86 2 C -84 -86, 84 -86, 86 2" fill="none" stroke="url(#lensArcTop)" stroke-width="3.4" filter="url(#softGlow)"/>
+      <path d="M -73 1 C -72 -76, 72 -76, 73 1" fill="none" stroke="#FFF4DC" stroke-width="1.2" opacity="0.88"/>
+
+      <path d="M -92 -2 C -90 86, 90 86, 92 -2" fill="none" stroke="url(#lensArcBottom)" stroke-width="6.5" opacity="0.30" filter="url(#softGlow)"/>
+      <path d="M -78 -1 C -76 77, 76 77, 78 -1" fill="none" stroke="url(#lensArcBottom)" stroke-width="2.2" opacity="0.82"/>
+
+      <!-- Photon Sphere Soft Halo -->
+      <circle cx="0" cy="0" r="84" fill="url(#photonHalo)" class="corona"/>
+
+      <!-- Event Horizon Shadow Sphere -->
+      <circle cx="0" cy="0" r="63" fill="#030406"/>
+      <circle cx="0" cy="0" r="63.8" fill="none" stroke="#F8E2B8" stroke-width="1.15" opacity="0.72"/>
+
+      <!-- Front Accretion Disk Sweeping Across Event Horizon -->
+      <path d="M -255 0 A 255 34 0 0 0 255 0" fill="none" stroke="url(#diskFrontGlow)" stroke-width="16" opacity="0.34" filter="url(#wideBlur)"/>
+      <path d="M -242 0 A 242 28 0 0 0 242 0" fill="none" stroke="url(#diskFrontGlow)" stroke-width="6.2" filter="url(#softGlow)"/>
+      <path d="M -226 1 A 226 23 0 0 0 226 1" fill="none" stroke="url(#diskFrontGlow)" stroke-width="2.1"/>
+      <path d="M -185 3 A 185 18 0 0 0 185 3" fill="none" stroke="#FFF8EA" stroke-width="0.95" opacity="0.92"/>
+      <!-- Subtle Secondary Dust Ribbon -->
+      <path d="M -262 6 A 262 40 0 0 0 262 6" fill="none" stroke="url(#diskBackGlow)" stroke-width="1" opacity="0.5"/>
+    </g>
+
+    <!-- Editorial Typography (Left Column) -->
+    <g>
+      <text x="68" y="96" class="eyebrow">DYLAN THOMAS · INTERSTELLAR</text>
+
+      <text x="68" y="160" class="verse-en">Do not go gentle</text>
+      <text x="68" y="206" class="verse-en">into that good night.</text>
+
+      <text x="68" y="250" class="verse-zh">不要温和地走进那个良夜。</text>
+
+      <line x1="68" y1="284" x2="128" y2="284" stroke="url(#goldRule)" stroke-width="1.2"/>
+
+      <text x="68" y="318" class="identity">@jacktan562688</text>
+    </g>
+  </g>
+
+  <!-- Crisp Outer Hairline Border -->
+  <rect x="0.5" y="0.5" width="1199" height="379" rx="14" ry="14" fill="none" stroke="#222630" stroke-width="1"/>
+</svg>

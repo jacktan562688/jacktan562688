@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 96" width="1200" height="96" role="img" aria-label="Rage, rage against the dying of the light.">
+  <defs>
+    <style>
+      .closing-en {
+        font-family: Georgia, 'Times New Roman', 'Palatino Linotype', serif;
+        font-style: italic;
+        font-size: 18px;
+        letter-spacing: 0.8px;
+        fill: #D9D3C7;
+      }
+      .closing-zh {
+        font-family: 'Noto Serif SC', 'Source Han Serif SC', 'Songti SC', 'STSong', 'SimSun', Georgia, serif;
+        font-size: 12px;
+        letter-spacing: 3px;
+        fill: #7B8394;
+      }
+    </style>
+    <linearGradient id="footerRuleDark" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#C9A46A" stop-opacity="0"/>
+      <stop offset="35%" stop-color="#C9A46A" stop-opacity="0.32"/>
+      <stop offset="50%" stop-color="#F2D29B" stop-opacity="0.72"/>
+      <stop offset="65%" stop-color="#C9A46A" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#C9A46A" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <line x1="260" y1="16" x2="940" y2="16" stroke="url(#footerRuleDark)" stroke-width="1"/>
+  <text x="600" y="52" text-anchor="middle" class="closing-en">Rage, rage against the dying of the light.</text>
+  <text x="600" y="78" text-anchor="middle" class="closing-zh">怒斥，怒斥光明的消逝。</text>
+</svg>
